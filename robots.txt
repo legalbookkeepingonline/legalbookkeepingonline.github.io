@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://legalbookkeepingonline.github.io/sitemap.xml
